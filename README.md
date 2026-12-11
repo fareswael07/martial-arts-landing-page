@@ -1,4 +1,6 @@
 # Martial arts landing page
+Live demo: https://fareswael07.github.io/martial-arts-landing-page/
+
 
 A single page about martial arts with five sections: martial arts in general, taekwondo, boxing, judo and wrestling. The navigation bar is not written in the HTML. It is generated in JavaScript from a `sections` array, so adding a section to that array adds a nav link too.
 
